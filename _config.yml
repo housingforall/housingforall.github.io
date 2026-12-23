@@ -9,11 +9,11 @@
 # Basic Site Settings
 locale                   : "en-US"
 site_theme               : "default"
-title                    : "Homepage"
+title                    : "Bo Li"
 title_separator          : "-"
 name                     : &name "Bo Li"
-description              : &description "Assistant Professor in Real Estate and Urban Development at Eindhoven University of Technology (TU/e), working on housing, real estate, and financialization."
-url                      : "https://housingforall.github.io" # 请替换为你的实际GitHub用户名
+description              : &description "Bo Li is an Assistant Professor at Eindhoven University of Technology (TU/e). He studies housing from the perspectives of households, landlords, investors and governments, with cases in Europe and China."
+url                      : "https://bo-li.org" # custom domain (see CNAME)
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "housingforall/housingforall.github.io" # 请替换为你的实际GitHub用户名
 
@@ -191,6 +191,15 @@ exclude:
   - README
   - tmp
   - vendor
+  - markdown_generator
+  - talkmap
+  - talkmap.py
+  - talkmap.ipynb
+  - talkmap_out.ipynb
+  - scripts
+  - CONTRIBUTING.md
+  - docker-compose.yaml
+  - README.md
 keep_files:
   - .git
   - .svn

@@ -1,4 +1,5 @@
 ---
+published: false
 title: "Housing Market Resilience in Post-COVID China: Cross-Regional Patterns and Global Comparison"
 collection: publications
 permalink: /publication/2024-working-paper-housing-market-resilience

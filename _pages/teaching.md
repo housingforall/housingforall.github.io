@@ -9,6 +9,8 @@ author_profile: true
 
 ## Eindhoven University of Technology
 
+At TU/e, I supervise PhD and master's students, and from 2027 also bachelor end projects.
+
 ### Quantitative Research Methods and Statistics (7U0B20), 2026/27
 *Course coordinator and lecturer, Department of the Built Environment*
 

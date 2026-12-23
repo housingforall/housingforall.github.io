@@ -1,25 +1,28 @@
 # main links links
 main:
-  - title: "China Housing Price Decline"
-    url: /china_housing/
-    
+  - title: "Research"
+    url: /research/
+
   - title: "Publications"
     url: /publications/
-    
-  - title: "Grants"
-    url: /grants/
-    
+
+  - title: "Data and Tools"
+    url: /tools/
+
   - title: "Teaching"
     url: /teaching/
-  
+
   - title: "Talks"
     url: /talks/
-    
+
+  - title: "Grants"
+    url: /grants/
+
  # - title: "CV"
  #   url: /cv/
-  
+
   - title: "Contact"
     url: /contact/
-    
+
   # - title: "Portfolio"
   #   url: /portfolio/
