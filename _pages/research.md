@@ -5,7 +5,7 @@ permalink: /research/
 author_profile: true
 ---
 
-I study housing from the perspectives of households, landlords, investors and governments. My overarching aim is to understand how housing decisions and the institutions that shape them affect access to housing and residents' housing experiences. My work combines two strands. The two strands intersect, since the housing options open to households depend on the decisions of landlords, investors and governments.
+I study housing from the perspectives of households, landlords, investors and governments. My overarching aim is to understand how housing decisions and the institutions that shape them affect access to housing and residents' housing experiences. My work combines two intersecting lines of research.
 
 ## Housing choice and residential mobility
 
@@ -13,8 +13,8 @@ I study the decisions of tenants and homeowners to rent, buy, move or exchange h
 
 ## Housing institutions and markets
 
-I study the decisions of landlords, investors and governments and their consequences for tenants, homeowners and housing markets. This work covers landlords' management practices, the role of institutional investors in rental housing, and the role of local government debt in housing downturns ([working paper](https://pure.tue.nl/ws/files/430933842/ms_lup_r1_oa.pdf)). It combines institutional analysis with large-scale listing and transaction data. In 2026 I started a national survey of Dutch private landlords and tenants, which includes choice experiments on landlords' responses to energy and rent regulation.
+I study the decisions of landlords, investors and governments and their consequences for tenants, homeowners and housing markets. This work covers landlords' management practices, the role of institutional investors in rental housing, the role of local government debt in housing downturns ([working paper](https://pure.tue.nl/ws/files/430933842/ms_lup_r1_oa.pdf)), and housing price segregation within cities. It combines institutional analysis with large-scale listing and transaction data. In 2026 I started a national survey of Dutch private landlords and tenants, which includes choice experiments on landlords' responses to energy and rent regulation.
 
 ## Decision-support tools
 
-I aim to translate behavioural models into decision-support tools that help households, landlords and policymakers compare their options, for example before a move, a renovation or a policy change. An [interactive map](/china_housing/) of housing price declines in Chinese cities is available under [Data and Tools](/tools/).
+I aim to translate behavioural models into decision-support tools that help households, landlords and policymakers make better-informed decisions, for example about a move, a renovation or a policy change. An [interactive map](/china_housing/) of housing price declines in Chinese cities is available under [Data and Tools](/tools/).
