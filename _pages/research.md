@@ -5,7 +5,7 @@ permalink: /research/
 author_profile: true
 ---
 
-I study housing from the perspectives of households, landlords, investors and governments. My overarching aim is to understand how housing decisions and the institutions that shape them affect access to housing and residents' housing experiences. My work combines two strands. They are closely linked, since the housing options open to households depend on the decisions of landlords, investors and governments.
+I study housing from the perspectives of households, landlords, investors and governments. My overarching aim is to understand how housing decisions and the institutions that shape them affect access to housing and residents' housing experiences. My work combines two strands. The two strands intersect, since the housing options open to households depend on the decisions of landlords, investors and governments.
 
 ## Housing choice and residential mobility
 
